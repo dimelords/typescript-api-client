@@ -1,5 +1,5 @@
 {
-  "name": "@ttab/api-client",
+  "name": "@dimelords/typescript-api-client",
   "version": "2.11.0",
   "description": "Browser-friendly TypeScript/JavaScript client for TT Nyhetsbyrån public APIs.",
   "homepage": "https://github.com/ttab/typescript-api-client/",
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "github:ttab/typescript-api-client"
+    "url": "git+https://github.com/dimelords/typescript-api-client.git"
   },
   "keywords": [
     "api",
@@ -49,5 +49,8 @@
     "ts-jest": "^29.1.0",
     "ts-node": "^10.9.1",
     "typescript": "^5.0.4"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
